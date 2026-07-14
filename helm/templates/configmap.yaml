@@ -1,0 +1,7 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: spring-petclinic-config
+data:
+  APP_ID: spring-petclinic
+  PORT: "8080"

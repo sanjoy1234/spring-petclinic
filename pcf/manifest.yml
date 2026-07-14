@@ -1,0 +1,9 @@
+applications:
+- name: spring-petclinic
+  memory: 1G
+  instances: 2
+  buildpacks:
+  - java_buildpack
+  routes:
+  - route: spring-petclinic.apps.internal
+  services: ['mysql']
