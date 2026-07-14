@@ -1,0 +1,11 @@
+{
+  "application": {
+    "name": "spring-petclinic",
+    "uris": [
+      "spring-petclinic.apps.internal"
+    ],
+    "application_id": "mock-spring-petclinic"
+  },
+  "cf_api": "https://api.mock.pcf.internal",
+  "redis": []
+}
